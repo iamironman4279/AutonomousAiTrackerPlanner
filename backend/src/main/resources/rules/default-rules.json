@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {
+      "condition": "day == Sunday && no_tasks",
+      "action": "Laundry"
+    },
+    {
+      "condition": "day == Sunday && no_tasks",
+      "action": "Clean kitchen"
+    }
+  ]
+}
